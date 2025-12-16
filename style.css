@@ -1,0 +1,20 @@
+
+footer {
+      background-color: #c5c1c1;
+      color: white;
+      text-align: center;
+      padding: 5px;
+      position: fixed;
+      bottom: 0;
+      width: 99%;
+      display: flex;              /* biar logo & teks sejajar */
+      align-items: center;        /* vertikal rata tengah */
+      justify-content: center;    /* horizontal rata tengah */
+      gap: 10px;                  /* jarak antara logo & teks */
+    }
+
+    footer img.logo {
+      height: 30px;   /* atur tinggi logo */
+      width: auto;    /* biar proporsional */
+}
+
